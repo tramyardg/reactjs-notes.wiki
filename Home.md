@@ -1,6 +1,14 @@
 Welcome to the reactjs-notes wiki!
 # Table of Contents
-[Create ReactJS app](#create-reactjs-app)
+- [create ReactJS app](#create-reactjs-app)
+- [two important imports](#two-important-imports)
+- [self closing tag](#self-closing-tag)
+- [curly braces in JSX](#curly-braces-in-jsx)
+- [comments](#comments)
+- [styles in JSX](#styles-in-jsx)
+- [conditional statement in JSX](#conditional-statement-in-jsx)
+- [createElement](#createElement)
+***
 ### create ReactJS app
 ```
 npx create-react-app myapp
@@ -53,7 +61,8 @@ var showResult = function() {
 <div className={ success ? 'green' : 'red' }/>
 React.createElement("div", {className: success ? 'green' : 'red'})
 ```
-### React.createElement(type, [props], [...children])
+### createElement
+React.createElement(type, [props], [...children])
 - type: (such as 'div' or 'span'
 - [props]:  React component type (a class or a function), or a React fragment type.
 - [...children]
