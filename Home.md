@@ -8,6 +8,8 @@
 - [conditional statement in JSX](#conditional-statement-in-jsx)
 - [createElement](#createelement)
 - [handle event](#handle-event)
+- [class name](#class-name)
+- [render a component](#render-a-component)
 ***
 ### create ReactJS app
 ```
@@ -89,4 +91,13 @@ class Button extends React.Component {
     return <button onClick={this.scream}>AAAAAH!</button>;
   }
 }
+```
+### class name
+Class name should be written in UpperCamelCase.
+```
+class MyComponentClass extends Component {}
+```
+### render a component
+```
+ReactDOM.render(<MyComponentClass />, document.getElementById('app'));
 ```
