@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 - [create ReactJS app](#create-reactjs-app)
 - [two important imports](#two-important-imports)
 - [self closing tag](#self-closing-tag)
@@ -7,6 +7,7 @@
 - [styles in JSX](#styles-in-jsx)
 - [conditional statement in JSX](#conditional-statement-in-jsx)
 - [createElement](#createelement)
+- [handle event](#handle-event)
 ***
 ### create ReactJS app
 ```
@@ -58,7 +59,14 @@ var showResult = function() {
 };
 // Using ternary operator
 <div className={ success ? 'green' : 'red' }/>
-React.createElement("div", {className: success ? 'green' : 'red'})
+React.createElement("div", {className: success ? 'green' : 'red'});
+---
+if (coinToss() === 'heads') {
+    img = <img src={pics.kitty} />
+} else {
+    img = <img src={pics.doggy} />
+}
+const img = <img src={pics[coinToss() == 'heads' ? 'kitty' : 'doggy']} />;
 ```
 ### createElement
 React.createElement(type, [props], [...children])
@@ -70,4 +78,15 @@ React.createElement(type, [props], [...children])
 <div> Mike &amp; Shawn </div>
 // will produce
 React.createElement("div", null, " Mike & Shawn ")
+```
+### handle event
+```
+class Button extends React.Component {
+  scream() {
+    alert('AAAAAAAAHHH!!!!!');
+  }
+  render() {
+    return <button onClick={this.scream}>AAAAAH!</button>;
+  }
+}
 ```
