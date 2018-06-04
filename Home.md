@@ -1,4 +1,3 @@
-Welcome to the reactjs-notes wiki!
 # Table of Contents
 - [create ReactJS app](#create-reactjs-app)
 - [two important imports](#two-important-imports)
@@ -7,7 +6,7 @@ Welcome to the reactjs-notes wiki!
 - [comments](#comments)
 - [styles in JSX](#styles-in-jsx)
 - [conditional statement in JSX](#conditional-statement-in-jsx)
-- [createElement](#createElement)
+- [createElement](#createelement)
 ***
 ### create ReactJS app
 ```
